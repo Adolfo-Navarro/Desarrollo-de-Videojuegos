@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://m3yjcadrh88b"]
+
+[ext_resource type="Texture2D" uid="uid://buaxjgv5mnvdg" path="res://sprites/escenarios/Mossy Tileset/Mossy - FloatingPlatforms.png" id="1_b5bdj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6eams"]
+size = Vector2(1376, 211.5)
+
+[node name="plataforma" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(219, 369)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("1_b5bdj")
+region_enabled = true
+region_rect = Rect2(15.1108, 1557.25, 2032.43, 482.494)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(208, 352)
+shape = SubResource("RectangleShape2D_6eams")
